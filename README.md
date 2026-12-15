@@ -22,6 +22,52 @@ Each project has its own folder containing the source code and a separate `READM
 | 04 | [Contact-Management-System](./04-Contact-Managment-system/) | Add your contacts name and numbers also editing them or remove them |
 ---
 
+## Recommended Next Projects
+
+Build these projects in order. Each one adds a practical Python skill while reusing ideas from the earlier games and menu-driven programs. Start with a small working version, then add the later milestones.
+
+### 05. Expense Tracker
+
+Create a command-line app to record expenses, list them, and show totals by category.
+
+- **Learn:** functions, input validation, dates with `datetime`, and CSV file handling.
+- **Milestones:** add and validate an expense; save and load expenses in a CSV file; calculate totals by category and date range.
+- **Try next:** add a monthly spending limit and warn when a category goes over budget.
+
+### 06. Quiz and Flashcard App
+
+Let users practice questions, see their score, and save questions for later sessions.
+
+- **Learn:** lists and dictionaries for question data, JSON, randomization, and separating code into modules.
+- **Milestones:** run a quiz from a built-in question list; load questions from JSON; save scores and review missed questions.
+- **Try next:** add difficulty levels or a spaced-review mode for missed flashcards.
+
+### 07. Safe File Organizer
+
+Sort files in a chosen folder into subfolders by file type.
+
+- **Learn:** `pathlib`, filesystem operations, loops, and handling errors.
+- **Milestones:** inspect files and show a proposed organization; add a dry-run mode; only then let the user confirm moving files.
+- **Try next:** add an undo log or custom file-type categories. Always test with a temporary sample folder first.
+
+### 08. Weather CLI
+
+Ask for a location and display a short forecast using a public weather API.
+
+- **Learn:** making HTTP requests, reading JSON responses, and handling network and API errors.
+- **Milestones:** fetch and display one forecast; validate the location; handle unavailable network/API responses clearly.
+- **Try next:** cache the last successful forecast or show a multi-day summary. Prefer an API that does not require a key so no credentials need to be stored.
+
+### 09. Library Manager
+
+Manage a small collection of books and track books being borrowed or returned.
+
+- **Learn:** SQLite, SQL queries, CRUD operations, and organizing a larger program into functions or modules.
+- **Milestones:** create a database and books table; add, search, update, and remove books; track loans and returns.
+- **Try next:** add due dates and a report of overdue books.
+
+For each project, write a focused README with its goal, concepts practiced, setup/run instructions, and a few example inputs and outputs. Test the normal path and at least one invalid input before moving on.
+
 ## About This Repository
 
 This repository is mainly for learning and practice.
